@@ -1,0 +1,30 @@
+
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.pytest_cache/
+.ruff_cache/
+
+# Virtual environments & local secrets/caches
+.venv
+.env
+.env.*
+!.env.example
+config.json
+.cache/
+*.sqlite
+*.db
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+*.tsbuildinfo
+
+# OS / editor artifacts & logs
+.DS_Store
+*.log
+*.err
